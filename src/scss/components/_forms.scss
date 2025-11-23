@@ -1,0 +1,157 @@
+@use "../abstracts/variables"  as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+
+		// .form__item
+		&__item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+		}
+
+		// .form__label
+		&__label {
+         font-size: $fontSize18;
+         font-weight: 700;
+
+      span{
+         color: $colorAccent;
+      }
+		}
+
+		// .form__input
+		&__input {
+      height: 44px;
+      padding: 5px 15px;
+      border: solid 2px $colorAccent;
+		}
+
+		// .form__textarea
+		&__textarea {
+      min-height: 120px;
+      resize: vertical;
+      padding: 5px 15px;
+      border: solid 2px $colorAccent;
+		}
+
+		// .form__button
+		&__button {
+      align-self: start;
+      padding: 14px 27px;
+      font-size: $fontSize12;
+      text-transform: uppercase;
+		}
+}
+
+.log-in {
+   padding: 60px 70px;
+   background-color: $colorWhite;
+   font-size: $fontSize14;
+   color: $colorBlack;
+}
+
+.login-form {
+   width: min(50vw, 340px);
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+
+   // .login-form__item
+   &__item {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      .eye-btn{
+         position: absolute;
+         top: 30px;
+         right: 15px;
+         width: 18px;
+         height: 18px;
+         background: url("/src/assets/images/eye.svg") center / contain no-repeat;
+         cursor: pointer;
+      }
+
+      &--checkbox{
+         display: flex;
+         flex-direction: row;
+         align-items: center;
+         gap: 7px;
+      }
+   }
+
+   // .login-form__input
+   &__input {
+      height: 40px;
+      padding: 5px 15px;
+      border: solid 2px $colorAccent;
+   }
+
+   // .login-form__label
+   &__label {
+      font-size: 9px;
+
+      span{
+         color: $colorAccent;
+      }
+   }
+
+   // .login-form__bottom
+   &__bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+   }
+
+   // .login-form__checkbox
+   &__checkbox {
+      position: relative;
+      width: 16px;
+      height: 16px;
+      appearance: none;
+      border: 2px solid $colorLightGray;
+      background-color: $colorWhite;
+      transition: border-color 0.5s ease;
+      cursor: pointer;
+
+      &::before {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: $colorBlack;
+        outline: 2px solid $colorLightGray;
+        scale: 0.8;
+        opacity: 0;
+        transition: opacity 0.5s ease, background-color 0.5s ease, outline-color 0.5s ease;
+      }
+
+      &:checked::before {
+          opacity: 1;
+        }
+   }
+
+   // .login-form__forgot
+   &__forgot {
+      font-size: 9px;
+      font-weight: 700;
+      color: $colorAccent;
+   }
+
+   // .login-form__button
+   &__button {
+      padding: 13px 27px;
+      font-family: $helveticaFamily;
+      font-size: $fontSize12;
+      font-weight: 700;
+      text-transform: uppercase;
+   }
+}

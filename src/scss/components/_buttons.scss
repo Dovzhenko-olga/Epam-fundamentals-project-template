@@ -1,0 +1,32 @@
+@use "../abstracts/variables"  as *;
+
+.purple-button{
+  position: relative;
+  padding: 18px 20px;
+  font-family: $montserratFamily;
+  font-size: $fontSize18;
+  font-weight: bold;
+  text-align: center;
+  color: $colorWhite;
+  background-color: $colorAccent;
+  overflow: hidden;
+  transition: all 0.5s ease;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -35%;
+      left: -35%;
+      transform: skew(-20deg);
+      height: 170%;
+      width: 30%;
+      background:#ffffff54 linear-gradient(90deg, #0000, #ffffff61);
+    }
+
+    @media (any-hover: hover), (pointer: fine){
+      &:hover::before {
+        translate: 500%;
+        transition: translate 1s;
+      }
+    }
+}

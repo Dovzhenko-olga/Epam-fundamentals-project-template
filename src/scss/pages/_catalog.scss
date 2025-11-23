@@ -1,0 +1,424 @@
+@use "../abstracts/variables"  as *;
+@use "../abstracts/mixins" as *;
+
+// Catalog
+
+.gallery {
+		// .gallery__header
+		&__header {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px 25px;
+      margin-bottom: 35px;
+
+      @media (width <= $mediaTablet){
+        flex-direction: column;
+        align-items: start;
+      }
+		}
+
+		// .gallery__sort
+		&__sort {
+      display: flex;
+      gap: 50px;
+
+      @media (width <= $mediaTablet){
+        gap: 10px 25px;
+      }
+
+      @media (width <= 390px){
+        flex-direction: column;
+      }
+		}
+
+		// .gallery__sorting
+		&__sorting {
+      max-width: 200px;
+      padding: 10px 14px;
+      border: solid 1px $colorLighty;
+      font-family: inherit;
+      font-size: $fontSize15;
+      transition: all 0.3s ease;
+
+      &.checked{
+        border-color: $colorAccent;
+        background-color: $colorLighty;
+      }
+		}
+
+		// .gallery__search
+		&__search {
+      position: relative;
+      max-width: 340px;
+      padding: 10px 14px;
+      border: solid 1px $colorLighty;
+      background: url("/src/assets/images/search.svg") 95% center / 17px 17px no-repeat;
+
+      &::placeholder{
+        font-size: $fontSize15;
+      }
+
+      &:focus::placeholder {
+        opacity: 0;
+      }
+		}
+
+    // .gallery__search-message
+    &__search-message{
+      position: absolute;
+      top: -50px;
+      right: -20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      width: 300px;
+      height: 200px;
+      background-color: $colorShadow;
+      border-top-right-radius: 15px;
+      border-bottom-left-radius: 15px;
+      font-size: $fontSizeLogo;
+      font-weight: 900;
+      line-height: 1.3;
+      color: $colorBlack;
+
+      @media (width <= $mediaTablet){
+        top: 45vh;
+        width: 250px;
+        height: 150px;
+      }
+
+      @media (width <= 425px){
+        top: 50%;
+        font-size: $fontSize20;
+      }
+    }
+
+		// .gallery__block
+		&__block {
+      display: flex;
+      gap: 50px;
+
+      @media (width <= $mediaDesktop){
+        gap: 20px 30px;
+      }
+
+      @media (width <= $mediaTablet){
+        flex-direction: column;
+      }
+		}
+
+    // .gallery__wrapper
+    &__wrapper{
+      min-width: 70%;
+      display: flex;
+      flex-direction: column;
+      gap: 60px;
+      justify-content: space-between;
+
+      @media (width <= $mediaTablet){
+        min-width: 100%;
+      }
+    }
+
+		// .gallery__list
+		&__list {
+      flex-grow: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 50px 11px;
+
+       @media (width <= 650px){
+        display: flex;
+        overflow: auto;
+        margin-inline: 15px;
+        padding-left: 15px;
+
+        & .product-item{
+          flex: 0 0 185px;
+        }
+       }
+		}
+
+		// .gallery__pagination
+		&__pagination {
+      align-self: end;
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+      align-items: center;
+		}
+
+		// .gallery__pages-numbers
+		&__pages-numbers {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+		}
+
+		// .gallery__page
+		&__page {
+      width: 40px;
+      height: 40px;
+      padding: 13px 11px;
+      border-radius: 8px;
+      text-align: center;
+      cursor: pointer;
+
+      @include buttonConfig(solid 3px transparent, inherit);
+
+      transition: all 0.3s ease;
+
+      @media (any-hover: hover), (pointer: fine) {
+        &:hover {
+          background-color: $colorAccent;
+        }
+      }
+      
+		}
+
+    &__page.active-btn{
+      background-color: $colorAccent;
+      
+      @media (any-hover: hover), (pointer: fine) {
+        &:hover {
+          @include buttonConfig(solid 3px $colorAccent, $colorWhite);
+        }
+      }
+    }
+
+		// .gallery__next-button
+		&__next-button {
+      display: flex;
+      gap: 13px;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 20px;
+      border-radius: 8px;
+
+      @include buttonConfig(solid 3px $colorAccent, inherit);
+
+      font-family: $helveticaFamily;
+      font-size: $fontSize12;
+      font-weight: bold;
+      color: $colorBlack;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease;
+
+    &::after {
+      content: "";
+      align-self: flex-end;
+      width: 5px;
+      height: 12px;
+      background: url("/src/assets/images/arrow-right.svg") 0 2px / 100% no-repeat;
+        }
+
+        &:disabled{
+          background-color: $colorLightGray;
+          cursor: auto;
+
+          @media (any-hover: hover), (pointer: fine) {
+        &:hover {
+          background-color: $colorLightGray;
+        }
+      }
+        }
+
+      @media (any-hover: hover), (pointer: fine) {
+        &:hover {
+          background-color: $colorAccent;
+        }
+      }
+		}
+}
+
+.filters {
+  margin-bottom: 20px;
+
+		// .filters__block
+		&__block {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 25px;
+      margin-bottom: 60px;
+      padding: 22px 8px 35px;
+      border-top: solid 2px $colorAccent;
+      border-bottom: solid 2px $colorAccent;
+      transition: all 0.3s ease;
+
+      @media (width <= $mediaDesktop){
+        margin-bottom: 20px;
+        padding: 20px 8px;
+      }
+		}
+
+		// .filters__label
+		&__label {
+      flex: 0 1 calc(100% / 4 - ((25px * (4 - 1)) / 4));
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      font-weight: bold;
+		}
+
+		// .filters__select
+		&__select {
+      padding: 12px 15px;
+      border: solid 1px $colorLighty;
+      font-family: inherit;
+      font-size: $fontSize15;
+      transition: all 0.3s ease;
+
+      &.checked{
+        border-color: $colorAccent;
+        background-color: $colorLighty;
+      }
+		}
+    
+		// .filters__label--checkbox
+		&__label--checkbox {
+      align-self: start;
+      gap: 25px;
+		}
+
+    // .filters__checkbox
+    &__checkbox{
+      position: relative;
+      width: 22px;
+      height: 22px;
+      align-self: start;
+      appearance: none;
+      border-radius: 50%;
+      border: 4px solid $colorLightGray;
+      background-color: $colorWhite;
+      transition: border-color 0.5s ease;
+      cursor: pointer;
+
+      &::before {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: $colorBlack;
+        outline: 5px solid $colorLightGray;
+        scale: 0.8;
+        opacity: 0;
+        transition: opacity 0.5s ease, background-color 0.5s ease, outline-color 0.5s ease;
+      }
+
+      &:checked::before {
+          opacity: 1;
+        }
+  }
+
+		// .filters__buttons
+		&__buttons {
+      padding: 0 8px;
+      display: flex;
+      gap: 20px;
+		}
+
+		// .filters__button
+		&__button {
+      padding: 20px 50px;
+
+      @media (width <= $mediaDesktop){
+        padding: 20px 30px;
+      }
+
+      @media (width <= 450px){
+        padding: 15px 8px;
+        font-size: $fontSizeMain;
+      }
+		}
+}
+
+.sets {
+  // .sets__title
+  &__title {
+    font-weight: bold;
+    margin-bottom: 23px;
+  }
+
+  // .sets__list
+  &__list {
+    font-size: $fontSize15;
+
+    @media (width <= $mediaTablet){
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+      > *:not(:last-child){
+        margin-bottom: 25px;
+
+        @media (width <= $mediaTablet){
+          margin-bottom: 0;
+        }
+      }
+		}
+
+		// .sets__item
+		&__item {
+      display: flex;
+      gap: 10px 20px;
+
+      @media (width <= $mediaTablet){
+        flex-direction: column;
+        flex: 0 1 calc(100% / 3 - ((10px * (3 - 1)) / 3));
+        text-align: center;
+      }
+
+      @media (width <= 550px){
+        flex: 0 1 calc(100% / 2 - ((10px * (2 - 1)) / 2));
+      }
+		}
+
+		// .sets__img-link
+		&__img-link {
+      display: inline-block;
+      width: 87px;
+      height: 87px;
+      aspect-ratio: 1;
+
+      @media (width <= $mediaTablet){
+        margin: 0 auto;
+      }
+		}
+
+		// .sets__img
+		&__img {
+      object-fit: contain;
+		}
+
+		// .sets__description
+		&__description {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+		}
+
+		// .sets__rating
+		&__rating {
+      display: flex;
+      gap: 5px;
+
+      @media (width <= $mediaTablet){
+        justify-content: center;
+      }
+
+      svg{
+        width: 11px;
+        height: 12px;
+      }
+		}
+}

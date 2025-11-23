@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link href="/dist/main.css" rel="stylesheet">
+  <title>Best shop</title>
+  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="/src/js/product.js"></script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header__container">
+        <div class="header__wrapper">
+          <div class="header__top">
+            <div class="header__social social-header">
+              <a class="social-header__link" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-facebook"></use>
+                </svg>
+              </a>
+              <a class="social-header__link" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-twitter"></use>
+                </svg>
+              </a>
+              <a class="social-header__link" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </div>
+            <a href="/src/index.html" class="header__logo logo-header">
+              <div class="logo-header__img">
+                <img src="/src/assets/images/logo.png" alt="logo">
+              </div>
+              <div class="logo-header__text">best shop</div>
+            </a>
+            <div class="header__activity activity-header">
+              <a class="activity-header__link js-user" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-user"></use>
+                </svg>
+              </a>
+              <a class="activity-header__link cart-header" href="/src/html/cart.html">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-shopping-cart"></use>
+                </svg>
+                <span class="cart-header__quantity"></span>
+              </a>
+            </div>
+          </div>
+          <button class="header__burger-btn">
+            <span></span>
+          </button>
+          <div class="header__bottom">
+            <div class="header__menu menu">
+              <nav class="menu__body">
+                <ul class="menu__list">
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/index.html">
+                      Home
+                    </a>
+                  </li>
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/html/catalog.html">
+                      Catalog
+                      <svg class="menu__arrow">
+                        <use href="/src/assets/symbol-defs.svg#icon-arrow"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/html/about.html">
+                      About us
+                    </a>
+                  </li>
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/html/contact.html">
+                      Contact us
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="page">
+      <section class="product">
+        <div class="product__container">
+          <div class="product__purchase">
+          </div>
+          <div class="product__info information">
+            <ul class="information__titles">
+              <li class="information__title detail-title active-title">DETAILS</li>
+              <li class="information__title reviews-title">REVIEWS</li>
+              <li class="information__title">SHIPPING POLICY</li>
+            </ul>
+            <div class="information__detail">
+              <p>
+                Vestibulum commodo sapien non elit porttitor, vitae volutpat nibh mollis. Nulla porta risus id neque
+                tempor, in efficitur justo imperdiet. Etiam a ex at ante tincidunt imperdiet. Nunc congue ex vel nisl
+                viverra, sit amet aliquet lectus ullamcorper. Praesent luctus lacus non lorem elementum, eu tristique
+                sapien suscipit. Sed bibendum, ipsum nec viverra malesuada, erat nisi sodales purus, eget hendrerit dui
+                ligula eu enim. Ut non est nisi. Pellentesque tristique pretium dolor eu commodo. Proin iaculis nibh
+                vitae lectus mollis bibendum. Quisque varius eget urna sit amet luctus. Suspendisse potenti. Curabitur
+                ac placerat est, sit amet sodales risus. Pellentesque viverra dui auctor, ullamcorper turpis pharetra,
+                facilisis quam.
+              </p>
+              <p>
+                Proin iaculis nibh vitae lectus mollis bibendum. Quisque varius eget urna sit amet luctus. Suspendisse
+                potenti. Curabitur ac placerat est, sit amet sodales risus. Pellentesque viverra dui auctor, ullamcorper
+                turpis pharetra, facilisis quam. Proin iaculis nibh vitae lectus mollis bibendum.
+              </p>
+              <p>
+                Quisque varius eget urna sit amet luctus. Suspendisse potenti. Curabitur ac placerat est, sit amet
+                sodales risus. Pellentesque viverra dui auctor, ullamcorper turpis pharetra, facilisis quam.
+              </p>
+            </div>
+            <div class="information__reviews visually-hidden review">
+              <div class="review__block">
+                <h4 class="review__title">1 review for Global Explorer Max Comfort Suitcase Pro</h4>
+                <div class="review__body">
+                  <img class="review__image" src="/src/assets/images/review-customer.png" alt="elen harper">
+                  <div class="review__content">
+                    <div class="review__header">
+                      <div class="review__data">
+                        <h5 class="review__customer-name">Ella Harper</h5>
+                        <div class="review__date">/ June 11, 2025</div>
+                      </div>
+                      <div class="review__rating">
+                        <svg>
+                          <use href="/src/assets/symbol-defs.svg#icon-full-star"></use>
+                        </svg>
+                        <svg>
+                          <use href="/src/assets/symbol-defs.svg#icon-full-star"></use>
+                        </svg>
+                        <svg>
+                          <use href="/src/assets/symbol-defs.svg#icon-full-star"></use>
+                        </svg>
+                        <svg>
+                          <use href="/src/assets/symbol-defs.svg#icon-full-star"></use>
+                        </svg>
+                        <svg>
+                          <use href="/src/assets/symbol-defs.svg#icon-star"></use>
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="review__text">
+                      Proin iaculis nibh vitae lectus mollis bibendum. Quisque
+                      varius eget urna sit amet luctus. Suspendisse potenti
+                      curabitur ac placerat est, sit amet sodales risus.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="review__form adding-form">
+                <h5 class="adding-form__title">Add Review</h5>
+                <p class="adding-form__warning">
+                  Your email address won’t be shared with anybody. Required fields have the symbol <span>*</span>
+                </p>
+                <div class="adding-form__rate">
+                  <div class="adding-form__title-rate">RATE PRODUCT</div>
+                  <div class="adding-form__rating">
+                    <svg>
+                      <use href="/src/assets/symbol-defs.svg#icon-border-star"></use>
+                    </svg>
+                    <svg>
+                      <use href="/src/assets/symbol-defs.svg#icon-border-star"></use>
+                    </svg>
+                    <svg>
+                      <use href="/src/assets/symbol-defs.svg#icon-border-star"></use>
+                    </svg>
+                    <svg>
+                      <use href="/src/assets/symbol-defs.svg#icon-border-star"></use>
+                    </svg>
+                    <svg>
+                      <use href="/src/assets/symbol-defs.svg#icon-border-star"></use>
+                    </svg>
+                  </div>
+                </div>
+                <form class="adding-form__body">
+                  <label class="adding-form__label-textarea">
+                    <textarea name="customer-rewiev" required class="adding-form__textarea"
+                      placeholder="Your Review*"></textarea>
+                  </label>
+                  <div class="adding-form__inputs">
+                    <label class="adding-form__label-input">
+                      <span class="adding-form__descr adding-form__descr--hidden">Your Name*</span>
+                      <input class="adding-form__input" required name="customer-name" type="text"
+                        placeholder="Your Name*">
+                    </label>
+                    <label class="adding-form__label-input">
+                      <span class="adding-form__descr adding-form__descr--hidden">Your Email*</span>
+                      <input class="adding-form__input" required name="customer-email" type="email"
+                        placeholder="Your Email*">
+                    </label>
+                  </div>
+                  <label class="adding-form__label">
+                    <input class="adding-form__checkbox" type="checkbox">
+                    <span class="adding-form__checkbox-text">Save my name, email, and website in this browser for when I
+                      leave another comment.</span>
+                  </label>
+                  <button class="adding-form__button purple-button" type="submit">SUBMIT</button>
+                </form>
+              </div>
+              <div class="review__form-message review__form-message--hidden">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="likes">
+        <div class="likes__container">
+          <div class="likes__header">
+            <h2 class="likes__title">You May Also Like</h2>
+          </div>
+          <ul class="likes__list">
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__benefits benefits">
+          <h2 class="benefits__title">Our Benefits</h2>
+          <ul class="benefits__items">
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/plane.png" alt="plane">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/car.png" alt="car">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/coins.png" alt="coins">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/hat.png" alt="hat">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__content">
+          <div class="footer__left-panel">
+            <ul class="footer__links links-footer">
+              <li class="links-footer__category">
+                <h3 class="links-footer__title"><a href="/src/html/about.html">about us</a></h3>
+                <ul class="links-footer__list">
+                  <li class="links-footer__item">Organisation</li>
+                  <li class="links-footer__item">Partners</li>
+                  <li class="links-footer__item">Clients</li>
+                </ul>
+              </li>
+              <li class="links-footer__category">
+                <h3 class="links-footer__title">interesting links</h3>
+                <ul class="links-footer__list">
+                  <li class="links-footer__item">Photo Gallery</li>
+                  <li class="links-footer__item">Our Team</li>
+                  <li class="links-footer__item">Socials</li>
+                </ul>
+              </li>
+              <li class="links-footer__category">
+                <h3 class="links-footer__title">achievements</h3>
+                <ul class="links-footer__list">
+                  <li class="links-footer__item">Winning Awards</li>
+                  <li class="links-footer__item">Press</li>
+                  <li class="links-footer__item">Our Amazing Clients</li>
+                </ul>
+              </li>
+            </ul>
+            <div class="footer__information">
+              <h3 class="footer__info-title">shipping information</h3>
+              <p class="footer__info-text">
+                Nulla eleifend pulvinar purus, molestie euismod odio imperdiet ac. Ut sit amet erat nec nibh rhoncus
+                varius in non lorem. Donec interdum, lectus in convallis pulvinar, enim elit porta sapien, vel finibus
+                erat felis sed neque. Etiam aliquet neque sagittis erat tincidunt aliquam.
+              </p>
+            </div>
+          </div>
+          <div class="footer__right-panel">
+            <div class="footer__contact">
+              <h3 class="footer__head-contact"><a href="/src/html/contact.html">contact us</a></h3>
+              <p class="footer__text-contact">
+                Bendum dolor eu varius. Morbi fermentum velitsodales egetonec. volutpat orci. Sed ipsum felis, tristique
+                egestas et, convallis ac velitn consequat nec luctus.
+              </p>
+            </div>
+            <ul class="footer__data-contact list-contact">
+              <li class="list-contact__item phone">
+                <a class="phone__link" href="tel:+380931234567">
+                  <svg>
+                    <use href="/src/assets/symbol-defs.svg#icon-phone"></use>
+                  </svg>
+                  Phone: (+63) 236 6322
+                </a>
+              </li>
+              <li class="list-contact__item email">
+                <a class="email__link" href="mailto:public@news.com">
+                  <svg>
+                    <use href="/src/assets/symbol-defs.svg#icon-email"></use>
+                  </svg>
+                  public@news.com
+                </a>
+              </li>
+              <li class="list-contact__item time">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-watch"></use>
+                </svg>
+                <div class="time__working">
+                  <p>Mon - Fri: 10am - 6pm</p>
+                  <p>Sat - Sun: 10am - 6pm</p>
+                </div>
+              </li>
+              <li class="list-contact__item location">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-pin"></use>
+                </svg>
+                <div class="location__address">
+                  <p>639 Jade Valley,</p>
+                  <p>Washington Dc</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__copyright">&copy; Copyright 2025</div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="lightbox js-lightbox">
+    <div class="lightbox__overlay"></div>
+
+    <div class="lightbox__content">
+      <div class="log-in">
+        <form action="#" class="login-form">
+          <label class="login-form__item">
+            <span class="login-form__label">Your Email Address <span>*</span></span>
+            <input class="login-form__input login-form__input--email" required name="user-email" type="email">
+          </label>
+          <label class="login-form__item">
+            <span class="login-form__label">Password <span>*</span></span>
+            <input class="login-form__input login-form__input--password" required name="password" type="password">
+            <span class="eye-btn"></span>
+          </label>
+          <div class="login-form__bottom">
+            <label class="login-form__item login-form__item--checkbox">
+              <input class="login-form__checkbox" type="checkbox">
+              <span class="login-form__label">Remember me</span>
+            </label>
+            <a class="login-form__forgot" href="#">Forgot Your Password?</a>
+          </div>
+          <button class="login-form__button purple-button" type="button">Log in</button>
+        </form>
+      </div>
+    </div>
+
+    <button type="button" class="lightbox__button" data-action="close-lightbox"></button>
+  </div>
+</body>
+
+</html>

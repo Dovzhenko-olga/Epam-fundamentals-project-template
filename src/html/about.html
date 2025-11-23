@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link href="/dist/main.css" rel="stylesheet">
+  <title>Best shop</title>
+  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="/src/js/about.js"></script>
+</head>
+
+<body>
+  <div class="wrapper catalog-wrapper">
+    <header class="header">
+      <div class="header__container">
+        <div class="header__wrapper">
+          <div class="header__top">
+            <div class="header__social social-header">
+              <a class="social-header__link" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-facebook"></use>
+                </svg>
+              </a>
+              <a class="social-header__link" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-twitter"></use>
+                </svg>
+              </a>
+              <a class="social-header__link" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </div>
+            <a href="/src/index.html" class="header__logo logo-header">
+              <div class="logo-header__img">
+                <img src="/src/assets/images/logo.png" alt="logo">
+              </div>
+              <div class="logo-header__text">best shop</div>
+            </a>
+            <div class="header__activity activity-header">
+              <a class="activity-header__link js-user" href="#">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-user"></use>
+                </svg>
+              </a>
+              <a class="activity-header__link cart-header" href="/src/html/cart.html">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-shopping-cart"></use>
+                </svg>
+                <span class="cart-header__quantity"></span>
+              </a>
+            </div>
+          </div>
+          <button class="header__burger-btn">
+            <span></span>
+          </button>
+          <div class="header__bottom">
+            <div class="header__menu menu">
+              <nav class="menu__body">
+                <ul class="menu__list">
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/index.html">
+                      Home
+                    </a>
+                  </li>
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/html/catalog.html">
+                      Catalog
+                      <svg class="menu__arrow">
+                        <use href="/src/assets/symbol-defs.svg#icon-arrow"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li class="menu__item">
+                    <a class="menu__link current" href="/src/html/about.html">
+                      About us
+                    </a>
+                  </li>
+                  <li class="menu__item">
+                    <a class="menu__link" href="/src/html/contact.html">
+                      Contact us
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="page">
+      <section class="about-hero">
+        <div class="about-hero__container">
+          <h1 class="about-hero__title">About Us</h1>
+          <p>
+            Duis vestibulum elit vel neque pharetra vulputate. Duis rutrum non risus in imperdiet.
+          </p>
+        </div>
+      </section>
+      <section class="advantages">
+        <div class="advantages__container">
+          <ul class="advantages__list">
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <img class="advantages__image" src="/src/assets/images/superior-accuracy.png" alt="superior">
+                <div class="advantages__content">
+                  <h2 class="advantages__title">Superior Accuracy</h2>
+                  <p class="advantages__text">
+                    Qewist vestibulum elit vel neque pharetra vulputate scelerisque nisi urna.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <img class="advantages__image" src="/src/assets/images/awards.png" alt="awards">
+                <div class="advantages__content">
+                  <h2 class="advantages__title">Awards</h2>
+                  <p class="advantages__text">
+                    Vestibulum elit vel neque pharetra vulputate. Quisque scelerisque nisi urna.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <img class="advantages__image" src="/src/assets/images/ecological.png" alt="ecological">
+                <div class="advantages__content">
+                  <h2 class="advantages__title">Ecological</h2>
+                  <p class="advantages__text">
+                    Elit vel neque duis vestibulum pharetra vulputateuisque scelerisque nisi urna.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <img class="advantages__image" src="/src/assets/images/shipping-worlwide.png" alt="shipping worlwide">
+                <div class="advantages__content">
+                  <h2 class="advantages__title">Shipping Worlwide</h2>
+                  <p class="advantages__text">
+                    Quisque scelerisque nisi urna. Duis vestibulum elit vel neque pharetra vulputate.
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="arrivals">
+        <div class="arrivals__container">
+          <div class="arrivals__content">
+            <h2 class="arrivals__title">New Arrivals Every Week</h2>
+            <p>
+              Duis vestibulum elit vel neque pharetra vulputate. Quisque scelerisque nisi
+              urna. Duis rutrum non risus in imperdiet. Proin molestie accumsan nulla sit.
+              Quisque scelerisque nisi urnauis rutrum.
+            </p>
+            <p>
+              Vitrumuis vestibulum elit vel neque pharetra vulputate. Quisque scelerisque
+              nisi urna. Duis vestibulum elit vel neque pharetra vulputateuisque
+              scelerisque nisi urna.
+            </p>
+            <button class="arrivals__button purple-button">See All Models</button>
+          </div>
+          <div class="arrivals__image">
+            <img src="/src/assets/images/new-arrivals.jpg" alt="arrivals">
+          </div>
+        </div>
+      </section>
+      <section class="team">
+        <div class="team__container">
+          <h2 class="team__title">Our Incredible Team</h2>
+          <ul class="team__list">
+            <li class="team__item worker">
+              <div class="worker__card">
+                <div class="worker__image">
+                  <img src="/src/assets/images/natalia-foster.png" alt="natalia foster">
+                </div>
+                <h3 class="worker__name">NATALIIA FOSTER</h3>
+                <p class="worker__position">Product Manager</p>
+              </div>
+            </li>
+            <li class="team__item worker">
+              <div class="worker__card">
+                <div class="worker__image">
+                  <img src="/src/assets/images/alexandra-thompson.png" alt="alexandra thompson">
+                </div>
+                <h3 class="worker__name">ALEXANDRA THOMPSON</h3>
+                <p class="worker__position">Graphic Designer</p>
+              </div>
+            </li>
+            <li class="team__item worker">
+              <div class="worker__card">
+                <div class="worker__image">
+                  <img src="/src/assets/images/iryna-brooks.png" alt="iryna brooks">
+                </div>
+                <h3 class="worker__name">IRYNA BROOKS</h3>
+                <p class="worker__position">Head Of Marketing</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="banner-section">
+        <div class="banner-section__container">
+          <div class="banner-section__sale sale-banner">
+            <div class="sale-banner__left-card">
+              <p class="sale-banner__percentage">50%</p>
+              <p class="sale-banner__info">Curabitur vulputate arcu odio, ac facilisis diam.</p>
+            </div>
+            <div class="sale-banner__right-card">
+              <h2 class="sale-banner__title">Offer Of The Month</h2>
+              <p class="sale-banner__text">Curabitur vulputate arcu odio, ac facilisis diam. accumsan ut. Ut imperdiet
+                et leo in vulputate.</p>
+              <a class="sale-banner__button purple-button" href="#">Get Offer Today</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__benefits benefits">
+          <h2 class="benefits__title">Our Benefits</h2>
+          <ul class="benefits__items">
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/plane.png" alt="plane">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/car.png" alt="car">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/coins.png" alt="coins">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+            <li class="benefits__item">
+              <img class="benefits__image" src="/src/assets/images/hat.png" alt="hat">
+              <p class="benefits__text">Velit nisl sodales eget donec quis. volutpat orci.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__content">
+          <div class="footer__left-panel">
+            <ul class="footer__links links-footer">
+              <li class="links-footer__category">
+                <h3 class="links-footer__title"><a href="/src/html/about.html">about us</a></h3>
+                <ul class="links-footer__list">
+                  <li class="links-footer__item">Organisation</li>
+                  <li class="links-footer__item">Partners</li>
+                  <li class="links-footer__item">Clients</li>
+                </ul>
+              </li>
+              <li class="links-footer__category">
+                <h3 class="links-footer__title">interesting links</h3>
+                <ul class="links-footer__list">
+                  <li class="links-footer__item">Photo Gallery</li>
+                  <li class="links-footer__item">Our Team</li>
+                  <li class="links-footer__item">Socials</li>
+                </ul>
+              </li>
+              <li class="links-footer__category">
+                <h3 class="links-footer__title">achievements</h3>
+                <ul class="links-footer__list">
+                  <li class="links-footer__item">Winning Awards</li>
+                  <li class="links-footer__item">Press</li>
+                  <li class="links-footer__item">Our Amazing Clients</li>
+                </ul>
+              </li>
+            </ul>
+            <div class="footer__information">
+              <h3 class="footer__info-title">shipping information</h3>
+              <p class="footer__info-text">
+                Nulla eleifend pulvinar purus, molestie euismod odio imperdiet ac. Ut sit amet erat nec nibh rhoncus
+                varius in non lorem. Donec interdum, lectus in convallis pulvinar, enim elit porta sapien, vel finibus
+                erat felis sed neque. Etiam aliquet neque sagittis erat tincidunt aliquam.
+              </p>
+            </div>
+          </div>
+          <div class="footer__right-panel">
+            <div class="footer__contact">
+              <h3 class="footer__head-contact"><a href="/src/html/contact.html">contact us</a></h3>
+              <p class="footer__text-contact">
+                Bendum dolor eu varius. Morbi fermentum velitsodales egetonec. volutpat orci. Sed ipsum felis, tristique
+                egestas et, convallis ac velitn consequat nec luctus.
+              </p>
+            </div>
+            <ul class="footer__data-contact list-contact">
+              <li class="list-contact__item phone">
+                <a class="phone__link" href="tel:+380931234567">
+                  <svg>
+                    <use href="/src/assets/symbol-defs.svg#icon-phone"></use>
+                  </svg>
+                  Phone: (+63) 236 6322
+                </a>
+              </li>
+              <li class="list-contact__item email">
+                <a class="email__link" href="mailto:public@news.com">
+                  <svg>
+                    <use href="/src/assets/symbol-defs.svg#icon-email"></use>
+                  </svg>
+                  public@news.com
+                </a>
+              </li>
+              <li class="list-contact__item time">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-watch"></use>
+                </svg>
+                <div class="time__working">
+                  <p>Mon - Fri: 10am - 6pm</p>
+                  <p>Sat - Sun: 10am - 6pm</p>
+                </div>
+              </li>
+              <li class="list-contact__item location">
+                <svg>
+                  <use href="/src/assets/symbol-defs.svg#icon-pin"></use>
+                </svg>
+                <div class="location__address">
+                  <p>639 Jade Valley,</p>
+                  <p>Washington Dc</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__copyright">&copy; Copyright 2025</div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="lightbox js-lightbox">
+    <div class="lightbox__overlay"></div>
+
+    <div class="lightbox__content">
+      <div class="log-in">
+        <form action="#" class="login-form">
+          <label class="login-form__item">
+            <span class="login-form__label">Your Email Address <span>*</span></span>
+            <input class="login-form__input login-form__input--email" required name="user-email" type="email">
+          </label>
+          <label class="login-form__item">
+            <span class="login-form__label">Password <span>*</span></span>
+            <input class="login-form__input login-form__input--password" required name="password" type="password">
+            <span class="eye-btn"></span>
+          </label>
+          <div class="login-form__bottom">
+            <label class="login-form__item login-form__item--checkbox">
+              <input class="login-form__checkbox" type="checkbox">
+              <span class="login-form__label">Remember me</span>
+            </label>
+            <a class="login-form__forgot" href="#">Forgot Your Password?</a>
+          </div>
+          <button class="login-form__button purple-button" type="button">Log in</button>
+        </form>
+      </div>
+    </div>
+
+    <button type="button" class="lightbox__button" data-action="close-lightbox"></button>
+  </div>
+</body>
+
+</html>
